@@ -1,0 +1,16 @@
+{
+  "name": "SOV Adelina Adition SRL",
+  "short_name": "SOV Adelina",
+  "lang": "ro",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b0d0e",
+  "theme_color": "#111517",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

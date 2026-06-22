@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# La publicare, adaugă aici URL-ul final:
+# Sitemap: https://DOMENIU-CLIENT.RO/sitemap.xml
